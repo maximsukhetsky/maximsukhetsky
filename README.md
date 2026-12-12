@@ -52,6 +52,7 @@ Functional Programming, OOP
 
 - **[Ditital Portfolio](https://digital-portfolio-maxim-sukhetsky.vercel.app/):** everything I do as a Frontend Engineer is now in one place: experience, projects, and a quick way to get in touch.
 - **[Writing AI Tool](https://writing-ai-tool.vercel.app/):** an app built with Next.js, Supabase, and the Anthropic API that rewrites text using Claude. It streams responses, offers 6 writing modes, supports magic-link and Google sign-in, and keeps generation history and custom instructions per mode.
+- **[Work.ua(https://workua-eosin.vercel.app/)]:** A job search platform inspired by Work.ua, featuring a vacancies listing interface, job search, filtering, and a user-friendly experience for browsing job opportunities.
 
 ## 📚 Currently Learning
 
